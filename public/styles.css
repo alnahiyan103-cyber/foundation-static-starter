@@ -184,6 +184,15 @@ h2 { margin-bottom: 0; font-size: clamp(2.7rem, 5.4vw, 4.6rem); }
 .footer-bottom { display: flex; justify-content: space-between; gap: 1rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,.17); color: rgba(255,255,255,.56); font-size: .71rem; }
 .footer-bottom a { color: rgba(255,255,255,.82); text-decoration: none; }
 
+/* Scroll reveals are added by script.js only when motion is allowed and supported. */
+.motion-reveal { opacity: 0; transform: translate3d(0, 1.2rem, 0) scale(.99); transition: opacity .68s cubic-bezier(.2,.7,.2,1) var(--reveal-delay, 0ms), transform .68s cubic-bezier(.2,.7,.2,1) var(--reveal-delay, 0ms); }
+.motion-reveal.is-visible { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+.program-card.motion-reveal { transition: opacity .68s cubic-bezier(.2,.7,.2,1) var(--reveal-delay, 0ms), transform .25s ease, box-shadow .25s ease; }
+.program-card.motion-reveal.is-visible:hover { transform: translateY(-5px); }
+.program-grid .program-card:nth-child(2), .gallery-grid .gallery-item:nth-child(2) { --reveal-delay: 110ms; }
+.program-grid .program-card:nth-child(3), .gallery-grid .gallery-item:nth-child(3) { --reveal-delay: 220ms; }
+.purpose-cards .purpose-card:nth-child(2) { --reveal-delay: 140ms; }
+
 @keyframes fade-rise {
   from { opacity: 0; transform: translateY(16px); }
   to { opacity: 1; transform: translateY(0); }
@@ -268,4 +277,5 @@ h2 { margin-bottom: 0; font-size: clamp(2.7rem, 5.4vw, 4.6rem); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+  .motion-reveal, .motion-reveal.is-visible { opacity: 1 !important; transform: none !important; transition: none !important; }
 }
