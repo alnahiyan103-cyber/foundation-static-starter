@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-labelledby="title desc">
+  <title id="title">A conversation between neighbors</title>
+  <desc id="desc">Two people sit together and talk beneath a leafy tree.</desc>
+  <circle cx="280" cy="206" r="178" fill="#fff1dd" opacity=".95"/>
+  <path d="M118 335c44-66 103-98 177-98 72 0 129 32 170 98v32H118v-32Z" fill="#c6e3d4"/>
+  <path d="M170 322c8-52 35-81 76-81 41 0 69 29 76 81H170Z" fill="#24766c"/>
+  <circle cx="245" cy="214" r="36" fill="#b86f4e"/>
+  <path d="M210 213c0-30 15-49 37-49 24 0 38 19 35 45-17-3-29-12-38-28-7 15-18 25-34 32Z" fill="#283b38"/>
+  <path d="M253 322c7-50 33-78 73-78 39 0 66 28 73 78h-146Z" fill="#f4aa62"/>
+  <circle cx="325" cy="215" r="36" fill="#dfa57b"/>
+  <path d="M290 213c0-31 15-48 37-48 24 0 37 19 34 44-16-3-28-13-37-28-8 15-19 25-34 32Z" fill="#42352e"/>
+  <path d="M103 134c20-62 61-94 119-94 55 0 97 31 119 92-24 33-62 50-117 50-56 0-96-16-121-48Z" fill="#5e9c79"/>
+  <path d="M264 191V97m0 94-62-51m62 50 62-56" stroke="#72523e" stroke-linecap="round" stroke-width="12"/>
+  <path d="M175 131c14-14 29-18 46-13m66 5c16-9 32-8 47 2" fill="none" stroke="#fff1dd" stroke-linecap="round" stroke-width="8" opacity=".7"/>
+  <path d="M178 360h203" stroke="#103f46" stroke-linecap="round" stroke-width="9" opacity=".12"/>
+</svg>

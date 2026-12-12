@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" role="img" aria-labelledby="title">
+  <title id="title">Learning and access illustration</title>
+  <circle cx="180" cy="128" r="108" fill="#fff8ed"/>
+  <path d="M76 183c26-16 55-16 91 0v-91c-31-18-62-18-91 0v91Zm208 0c-26-16-55-16-91 0v-91c31-18 62-18 91 0v91Z" fill="#fff" stroke="#103f46" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M167 94v89m26-89v89M91 113c21-9 43-8 62 2m-62 20c20-8 42-8 62 1m65-21c18-10 39-11 61-2m-61 23c21-9 42-9 61-1" fill="none" stroke="#24766c" stroke-linecap="round" stroke-width="6"/>
+  <path d="M173 53c4-19 16-28 35-29-2 18-14 28-35 29Zm-12 15c-15-3-23-12-24-28 16 3 24 12 24 28Z" fill="#f4aa62"/>
+  <circle cx="73" cy="69" r="10" fill="#f4aa62"/><circle cx="286" cy="65" r="7" fill="#24766c"/>
+  <path d="M96 207h168" stroke="#103f46" stroke-linecap="round" stroke-width="8" opacity=".15"/>
+</svg>

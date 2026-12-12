@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" role="img" aria-labelledby="title">
+  <title id="title">Community support illustration</title>
+  <circle cx="180" cy="130" r="108" fill="#f4f8f6"/>
+  <path d="M52 180c22-28 45-43 70-43 26 0 46 15 64 43v28H52v-28Z" fill="#f4aa62"/>
+  <circle cx="122" cy="112" r="30" fill="#b86f4e"/><path d="M92 112c1-26 13-42 32-42 20 0 31 15 29 38-13-4-22-12-29-24-6 14-17 23-32 28Z" fill="#283b38"/>
+  <path d="M177 183c18-37 43-57 75-57 30 0 53 20 70 57v25H177v-25Z" fill="#24766c"/>
+  <circle cx="252" cy="104" r="34" fill="#dfa57b"/><path d="M218 105c-1-27 13-44 35-44 21 0 34 16 32 40-17-3-28-12-37-27-7 16-17 25-30 31Z" fill="#42352e"/>
+  <path d="M157 128c0-19 10-33 25-33 16 0 25 14 24 32-10-3-18-10-23-19-5 10-14 17-26 20Z" fill="#67a17a"/>
+  <path d="M181 129c-15 1-24-5-28-18 14-1 23 5 28 18Zm1-8c3-13 12-20 26-19-3 13-12 20-26 19Z" fill="#8ab77e"/>
+  <path d="M189 190c1-21 4-34 9-45 6 11 9 24 10 45" fill="#5e9c79"/>
+  <path d="M76 218h221" stroke="#103f46" stroke-linecap="round" stroke-width="8" opacity=".13"/>
+</svg>
